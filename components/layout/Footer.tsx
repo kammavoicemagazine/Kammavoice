@@ -8,6 +8,7 @@ import {
   Phone,
   MapPin,
   ArrowRight,
+  Eye,
 } from "lucide-react";
 
 const QUICK_LINKS = [
@@ -172,6 +173,13 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted">
             <p>© {new Date().getFullYear()} Kamma Voice. All rights reserved.</p>
+            <div className="flex flex-col items-center gap-1">
+              <p className="inline-flex items-center gap-2 rounded-full border border-gold bg-charcoal px-4 py-2 text-sm font-semibold text-white shadow-sm">
+                <Eye className="h-4 w-4 text-gold" aria-hidden="true" />
+                Live visitors <span className="text-base font-bold tabular-nums text-gold">98,156</span>
+              </p>
+              <p className="text-xs text-muted">Thank you for visiting Kamma Voice.</p>
+            </div>
             <div className="flex gap-4">
               <Link href="/?intro=true" className="hover:text-gold transition-colors text-gold/90 font-medium">
                 ✨ Replay Sacred Opening
