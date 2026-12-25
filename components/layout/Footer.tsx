@@ -37,7 +37,7 @@ const SOCIALS = [
 
 export default function Footer() {
   return (
-    <footer className="bg-surface border-t border-border-subtle hidden lg:block">
+    <footer className="bg-surface border-t border-border-subtle pb-24 lg:pb-0">
       {/* Newsletter Bar */}
       <div className="border-b border-border-subtle">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
@@ -174,7 +174,7 @@ export default function Footer() {
           <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted">
             <p>© {new Date().getFullYear()} Kamma Voice. All rights reserved.</p>
             <div className="flex flex-col items-center gap-1">
-              <p className="inline-flex items-center gap-2 rounded-full border border-gold bg-charcoal px-4 py-2 text-sm font-semibold text-white shadow-sm">
+              <p className="inline-flex items-center gap-2 rounded-full border border-gold bg-[#111111] px-4 py-2 text-sm font-semibold text-white shadow-sm">
                 <Eye className="h-4 w-4 text-gold" aria-hidden="true" />
                 Live visitors <span className="text-base font-bold tabular-nums text-gold">98,156</span>
               </p>
