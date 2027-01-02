@@ -1,0 +1,23 @@
+{
+  "id": "/calendar/2027",
+  "name": "Kamma Voice 2027 Calendar",
+  "short_name": "Kamma 2027",
+  "description": "The official Kamma Voice 2027 calendar. Explore all twelve original months for free.",
+  "lang": "en-IN",
+  "start_url": "/calendar/2027",
+  "scope": "/calendar/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eee8dc",
+  "theme_color": "#eee8dc",
+  "categories": ["lifestyle", "books"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/calendar/2027-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

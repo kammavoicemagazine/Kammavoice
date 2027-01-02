@@ -16,6 +16,7 @@ const QUICK_LINKS = [
   { href: "/gallery", label: "Photo Gallery" },
   { href: "/videos", label: "Videos & Reels" },
   { href: "/magazine", label: "Magazine" },
+  { href: "/calendar/2027", label: "2027 Calendar" },
   { href: "/about", label: "About Us" },
 ];
 
