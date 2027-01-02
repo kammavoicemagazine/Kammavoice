@@ -13,6 +13,7 @@ import { HeroSkeleton } from "@/components/ui/skeleton";
 import { getArticles, getCategories, getMagazines, getAllActiveAds } from "@/lib/firestore";
 import { MOCK_ARTICLES, CATEGORIES as MOCK_CATEGORIES } from "@/lib/mock-data";
 import type { Article, Category, Magazine, Advertisement } from "@/lib/types";
+import Image from "next/image";
 import Link from "next/link";
 import { Sparkles } from "lucide-react";
 
@@ -112,6 +113,24 @@ export default function HomePage() {
             {archiveMagazines.length > 0 && (
               <MagazineCarousel magazines={archiveMagazines} />
             )}
+
+            {/* Calendar discovery follows the magazine archive. */}
+            <section aria-labelledby="calendar-promo-title" className="border-y border-[#d9d0c1] bg-[#f1ece2] py-10 sm:py-14">
+              <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 sm:grid-cols-[1fr_0.75fr] sm:px-6 lg:gap-14 lg:px-8">
+                <div className="max-w-xl">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#96683e]">Kamma Voice · Official 2027 calendar</p>
+                  <h2 id="calendar-promo-title" className="mt-3 font-serif text-3xl font-semibold leading-tight text-[#282720] sm:text-4xl">YOUR YEAR. YOUR STORIES. 2027.</h2>
+                  <p className="mt-4 max-w-lg text-sm leading-7 text-[#5c574d] sm:text-base">Explore the Kamma Voice 2027 Digital Calendar — a beautifully presented collection of all twelve months, available to everyone online.</p>
+                  <Link href="/calendar/2027" className="mt-6 inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#282720] px-6 text-xs font-bold tracking-[0.12em] text-white transition-colors hover:bg-[#4a453a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#96683e] focus-visible:ring-offset-2">
+                    EXPLORE 2027 CALENDAR <span aria-hidden="true">→</span>
+                  </Link>
+                </div>
+                <Link href="/calendar/2027" aria-label="Preview and explore the Kamma Voice 2027 Calendar" className="group relative mx-auto block w-full max-w-[360px] rounded-md border border-[#cfc3b0] bg-[#fffdf8] p-2 shadow-[0_18px_36px_rgba(65,48,30,.14)] transition-transform duration-300 hover:-translate-y-1 sm:rotate-1">
+                  <Image src="/calendar/2027-preview.jpg" alt="Original January page from the Kamma Voice 2027 calendar" width={1000} height={1296} sizes="(max-width: 640px) 80vw, 360px" className="h-auto w-full rounded-[2px]" />
+                  <span className="absolute bottom-4 left-4 rounded-full border border-[#d8cdbb] bg-[#fffdf8]/95 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.15em] text-[#4a453a]">12 original months · free</span>
+                </Link>
+              </div>
+            </section>
 
             {/* 3. Breaking News Ticker */}
             {breakingNewsArticles.length > 0 && (
